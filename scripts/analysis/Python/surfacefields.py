@@ -141,7 +141,7 @@ def plot_surface_T_field(Var,nemo_t,mask,name,Vmin,Vmax):
     fig=plt.figure(); fig.clear()
     plt.pcolormesh(Var,cmap=cmap1,vmin=Vmin,vmax=Vmax)
     plt.colorbar(orientation='vertical',cmap=cmap1)
-    plt.title('Surface Sal Anom ' + name)
+    #plt.title('Surface Sal Anom ' + name)
 
 
 #%%
